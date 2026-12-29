@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AL — Private residences</title>
+<meta name="claude:search" content="A cinematic one-page website for a discreet builder of private residences. Visitors scroll through a house being built, a closing title, an oak door opening into a limestone hall, close-ups of marble, oak and bronze, a floor plan, six steps of the method and a contact section. Warm stone, ink and bronze tones with a day and night theme; a scroll-driven architectural film site.">
+<meta name="description" content="Private residences. By introduction only.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14161b">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('al-theme'); } catch (e) {}
+    var h = new Date().getHours();
+    document.documentElement.setAttribute('data-theme', saved || (h >= 7 && h < 19 ? 'day' : 'night'));
+    document.documentElement.classList.add('js', 'is-loading');
+  })();
+</script>
+<link rel="stylesheet" href="assets/css/al.css?v=23">
+</head>
+<body>
+
+<a class="skip" href="#principles">Skip to content</a>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__mark">AL</div>
+  <div class="loader__line"><span></span></div>
+  
+</div>
+
+<header class="masthead">
+  <a class="masthead__mark" href="#top" aria-label="AL, back to top">AL</a>
+  <nav class="masthead__nav" aria-label="Sections">
+    <a href="#principles">Principles</a>
+    <a href="#threshold">Interior</a>
+    <a href="#craft">Craft</a>
+    <a href="#method">Method</a>
+    <a href="#correspondence">Correspondence</a>
+  </nav>
+  <button class="theme-toggle" type="button" aria-label="Switch to the night edition"><span class="theme-toggle__dot"></span><span class="theme-toggle__label">Night</span></button>
+</header>
+
+<main id="top">
+
+  <!-- I. The residence builds itself as you scroll -->
+  <section class="film film--build" id="film" aria-label="A residence, from bare ground to first light">
+    <div class="film__stage">
+      <canvas class="film__canvas" data-frames="assets/film/build" data-count="160" data-hi="assets/film/residence-dusk.jpg"></canvas>
+      <div class="film__veil"></div>
+
+      <h1 class="film__mark" aria-label="AL"><span>A</span><span>L</span></h1>
+
+      <div class="film__chapters" aria-hidden="true">
+        <p class="chapter" data-from="0.04" data-to="0.23"><span class="chapter__n">I</span><span class="ln">Before a line is drawn,</span><span class="ln">we walk the land alone.</span></p>
+        <p class="chapter" data-from="0.26" data-to="0.49"><span class="chapter__n">II</span><span class="ln">Stone from a single quarry bench,</span><span class="ln">reserved for you, then closed.</span></p>
+        <p class="chapter" data-from="0.52" data-to="0.74"><span class="chapter__n">III</span><span class="ln">Oak felled in winter.</span><span class="ln">Bronze cast once.</span></p>
+      </div>
+
+      <div class="film__finale">
+        <p class="film__statement">For a name known everywhere,<br>a house known to no&nbsp;one.</p>
+        <p class="film__byline">Private residences · By introduction only</p>
+        <a class="film__cta" href="#correspondence"><span>Request a private conversation</span><i aria-hidden="true">→</i></a>
+      </div>
+
+      <div class="film__rail" aria-hidden="true">
+        <span class="film__rail-fill"></span>
+        <span class="film__rail-tick" style="--at:.04">I</span>
+        <span class="film__rail-tick" style="--at:.26">II</span>
+        <span class="film__rail-tick" style="--at:.52">III</span>
+        <span class="film__rail-tick" style="--at:.76">IV</span>
+      </div>
+      <p class="film__hint" aria-hidden="true"><span></span>Scroll to build</p>
+      <div class="film__paper" aria-hidden="true"></div>
+      <h2 class="film__title" id="principles-title">Built to be inherited. Never&nbsp;photographed.</h2>
+    </div>
+  </section>
+
+  <!-- II. Principles: the vow lights up word by word -->
+  <section class="principles" id="principles" aria-labelledby="principles-title">
+    <ol class="vows">
+      <li class="vow"><h3>Silence, by contract.</h3><p>No photograph, no plan, no name ever leaves a project. Every craftsman signs before the first visit, and the obligation outlives the house.</p></li>
+      <li class="vow"><h3>Protection, unseen.</h3><p>Safe rooms, perimeter and systems are drawn into the stone from the first sketch. Your guests will see a house. Your security detail will see a fortress.</p></li>
+      <li class="vow"><h3>One date, kept.</h3><p>The day of handover is set at our first meeting and never moved. The date is written into the contract. It does not move.</p></li>
+      <li class="vow"><h3>One name answers.</h3><p>From the first walk of the land to the last key, a single person is responsible to you, and to no one else.</p></li>
+    </ol>
+  </section>
+
+  <!-- III. Through the door -->
+  <section class="film film--hall" id="threshold" aria-label="Through the door, into the hall">
+    <div class="film__stage">
+      <canvas class="film__canvas" data-frames="assets/film/door" data-count="225" data-hi0="assets/film/door-closed.jpg"></canvas>
+      <div class="film__veil film__veil--soft"></div>
+      <div class="hall__flash" aria-hidden="true"></div>
+      <div class="hall__words">
+        <p class="hall__line" data-from="-0.6" data-to="0.24"><span class="ln">Behind this door,</span><span class="ln">you are no longer on view.</span></p>
+        <p class="hall__line" data-from="0.44" data-to="0.72"><span class="ln">Solid oak, nine centimetres thick,</span><span class="ln">hung to close in silence.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- IV. Craft: three materials, full scale, opened like book-matched slabs -->
+  <section class="craft" id="craft" aria-labelledby="craft-title">
+    <div class="craft__pin">
+      <figure class="slab" data-i="0">
+        <img class="slab__img" src="assets/img/mat-marble.jpg" width="2400" height="1350" decoding="async" alt="Book-matched Calacatta Viola marble, two slabs mirrored across a hairline joint.">
+        <div class="slab__light" aria-hidden="true"></div>
+        <figcaption class="slab__cap"><span class="slab__fig">01<small>Stone</small></span><span class="slab__name">Calacatta Viola, book-matched</span><span class="slab__note">Every slab on a wall is cut from a single block and opened like a book. The veins meet across the joint.</span></figcaption>
+      </figure>
+      <figure class="slab" data-i="1">
+        <img class="slab__img" src="assets/img/mat-oak.jpg" width="2400" height="1350" decoding="async" loading="lazy" alt="Quartersawn fumed oak meeting figured walnut at a hairline mitre.">
+        <div class="slab__light" aria-hidden="true"></div>
+        <figcaption class="slab__cap"><span class="slab__fig">02<small>Timber</small></span><span class="slab__name">Fumed oak and walnut</span><span class="slab__note">Logs chosen standing, seasoned for years, matched by hand. Mitres closed to two tenths of a millimetre.</span></figcaption>
+      </figure>
+      <figure class="slab" data-i="2">
+        <img class="slab__img" src="assets/img/mat-bronze.jpg" width="2400" height="1350" decoding="async" loading="lazy" alt="A hand-patinated, sand-cast bronze door pull on smoked oak.">
+        <div class="slab__light" aria-hidden="true"></div>
+        <figcaption class="slab__cap"><span class="slab__fig">03<small>Bronze</small></span><span class="slab__name">Hand-patinated bronze</span><span class="slab__note">Every pull and hinge cast for your house alone. Then the mould is broken.</span></figcaption>
+      </figure>
+      <div class="craft__intro">
+        <h2 class="craft__title" id="craft-title"><span class="ln">Stone chosen in the quarry.</span><span class="ln">Timber chosen standing.</span></h2>
+        <p class="lede">We go to the quarry and to the forest ourselves. A block is reserved for its veining, a log for its rings. Whatever falls short is returned, whatever it cost.</p>
+      </div>
+      <div class="craft__tri" aria-hidden="true"><span>Calacatta Viola</span><span>Fumed oak and walnut</span><span>Hand-patinated bronze</span></div>
+      <p class="craft__outro">Nothing here will ever be made twice.</p>
+      <div class="craft__flash" aria-hidden="true"></div>
+      <div class="craft__count" aria-hidden="true"><span class="craft__count-n">01</span> / 03</div>
+    </div>
+  </section>
+
+  <!-- V. The plan draws itself -->
+  <section class="plan" aria-labelledby="plan-title">
+    <div class="plan__pin">
+      <div class="plan__head">
+        <h2 class="plan__title" id="plan-title">One set of drawings.<br>Architecture, structure and protection, under one seal.</h2>
+      </div>
+      <svg class="plan__svg" viewBox="0 0 1200 520" role="img" aria-label="A ground floor plan being drawn: long limestone walls, an entrance hall, a stair and a courtyard.">
+        <g class="plan__grid">
+          <path d="M60 40V480M240 40V480M420 40V480M600 40V480M780 40V480M960 40V480M1140 40V480"/>
+        </g>
+        <g class="plan__walls">
+          <path pathLength="1" d="M80 100H1120V420H80Z"/>
+          <path pathLength="1" d="M92 112H1108V408H92Z"/>
+          <path pathLength="1" d="M330 112V300M330 340V408"/>
+          <path pathLength="1" d="M520 112V250M520 290V408"/>
+          <path pathLength="1" d="M520 250H700M740 250H860"/>
+          <path pathLength="1" d="M860 112V408"/>
+          <path pathLength="1" d="M92 260H210M250 260H330"/>
+          <path pathLength="1" d="M600 290H840V392H600Z"/>
+        </g>
+        <g class="plan__detail">
+          <path pathLength="1" d="M360 140H500M360 156H500M360 172H500M360 188H500M360 204H500M360 220H500M360 236H500"/>
+          <path pathLength="1" d="M360 130V246M500 130V246"/>
+          <path pathLength="1" d="M330 300A40 40 0 0 1 370 340"/>
+          <path pathLength="1" d="M700 250A40 40 0 0 0 740 290"/>
+          <path pathLength="1" d="M210 260A40 40 0 0 1 250 300"/>
+          <path pathLength="1" d="M620 100V60M680 100V60M940 100V60M1000 100V60M180 420V460M420 420V460M980 420V460"/>
+        </g>
+        <defs>
+          <clipPath id="room-hall"><rect x="92" y="112" width="238" height="296"/></clipPath>
+          <clipPath id="room-main"><rect x="524" y="112" width="332" height="138"/></clipPath>
+          <clipPath id="room-court"><rect x="600" y="290" width="240" height="102"/></clipPath>
+          <clipPath id="room-east"><rect x="864" y="112" width="244" height="296"/></clipPath>
+        </defs>
+        <defs>
+          <pattern id="pt-stone" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 .5H60M.5 0V15M30.5 15V30M0 15.5H60"/></pattern>
+          <pattern id="pt-oak" width="96" height="10" patternUnits="userSpaceOnUse"><path d="M0 .5H96M.5 0V5M48.5 5V10M0 5.5H96"/></pattern>
+          <pattern id="pt-marble" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 .5H34M.5 0V34"/></pattern>
+          <clipPath id="mat-wipe"><rect x="80" y="100" width="1040" height="320" style="transform: scaleX(var(--mat, 0)); transform-origin: 80px 0"/></clipPath>
+        </defs>
+        <g class="plan__mats" clip-path="url(#mat-wipe)">
+          <rect class="m-stone" x="92" y="112" width="238" height="296" fill="url(#pt-stone)"/>
+          <rect class="m-oak" x="524" y="112" width="332" height="138" fill="url(#pt-oak)"/>
+          <rect class="m-marble" x="600" y="290" width="240" height="102" fill="url(#pt-marble)"/>
+          <rect class="m-oak" x="864" y="112" width="244" height="296" fill="url(#pt-oak)"/>
+        </g>
+        <g class="plan__poche">
+          <path d="M80 100H1120V112H80Z M80 408H1120V420H80Z M80 112H92V408H80Z M1108 112H1120V408H1108Z M326 112H334V300H326Z M326 340H334V408H326Z M516 112H524V250H516Z M516 290H524V408H516Z M856 112H864V408H856Z"/>
+        </g>
+        <g class="plan__hatch">
+          <path d="M600 330L640 290M600 370L680 290M612 392L714 290M652 392L754 290M692 392L794 290M732 392L834 290M772 392L840 324M812 392L840 364"/>
+        </g>
+        <g class="plan__marks">
+          <circle cx="240" cy="28" r="10"/><circle cx="420" cy="28" r="10"/><circle cx="600" cy="28" r="10"/><circle cx="780" cy="28" r="10"/><circle cx="960" cy="28" r="10"/>
+          <text x="240" y="32">A</text><text x="420" y="32">B</text><text x="600" y="32">C</text><text x="780" y="32">D</text><text x="960" y="32">E</text>
+          <path d="M1170 380V440M1170 380L1162 398M1170 380L1178 398"/><text x="1170" y="458">N</text>
+          <path d="M960 500H1120M960 494V506M1000 497V503M1040 494V506M1120 494V506"/><text x="1040" y="516">0 — 10 m</text>
+        </g>
+        <g class="plan__dims">
+          <path pathLength="1" d="M80 470H1120M80 462V478M1120 462V478"/>
+          <path pathLength="1" d="M40 100V420M32 100H48M32 420H48"/>
+        </g>
+        <g class="plan__labels">
+          <text x="600" y="496">52 400</text>
+          <text x="22" y="266" transform="rotate(-90 22 266)">16 000</text>
+          <text x="430" y="276">Stair</text>
+          <text x="720" y="346">Court</text>
+          <text x="205" y="190">Hall</text>
+        </g>
+      </svg>
+      <p class="plan__caption"><span>Ground floor, 1:200</span><span class="plan__key"><span><i class="k k--stone"></i>Limestone</span><span><i class="k k--oak"></i>Fumed oak</span><span><i class="k k--marble"></i>Calacatta Viola</span></span><span>One copy. Yours.</span></p>
+      <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="seal-ring" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/></defs>
+        <circle cx="100" cy="100" r="96" class="seal__rim"/>
+        <circle cx="100" cy="100" r="58" class="seal__rim seal__rim--in"/>
+        <text class="seal__ring"><textPath href="#seal-ring">ARCHITECTURE · STRUCTURE · PROTECTION · ONE SEAL · </textPath></text>
+        <text class="seal__mono" x="100" y="117">AL</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- VI. Method -->
+  <section class="method" id="method" aria-labelledby="method-title">
+    <div class="method__pin">
+      <h2 class="method__title" id="method-title">Six steps.<br>The order never changes.</h2>
+      <div class="method__counter" aria-hidden="true"><span class="method__roll"><span class="method__strip"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span></span></span><span class="method__counter-of">/ 06</span></div>
+      <div class="method__track" aria-hidden="true"><span class="method__fill"></span></div>
+      <ol class="steps">
+        <li class="step"><img class="step__img" src="assets/img/steps/01-letter.jpg" alt="" decoding="async" loading="lazy"><span class="step__n">01</span><h3><span>Introduction</span></h3><p>We are introduced by someone you already trust. There is no other way in.</p></li>
+        <li class="step"><img class="step__img" src="assets/img/steps/02-brief.jpg" alt="" decoding="async" loading="lazy"><span class="step__n">02</span><h3><span>The brief</span></h3><p>One conversation, in person, wherever you choose. No notes leave the room.</p></li>
+        <li class="step"><img class="step__img" src="assets/img/steps/03-drawing.jpg" alt="" decoding="async" loading="lazy"><span class="step__n">03</span><h3><span>Drawing</span></h3><p>Architecture, engineering and security drawn as a single set, by one office.</p></li>
+        <li class="step"><img class="step__img" src="assets/img/steps/04-material.jpg" alt="" decoding="async" loading="lazy"><span class="step__n">04</span><h3><span>Material</span></h3><p>Stone reserved at the quarry, timber in the forest, before anything is cut.</p></li>
+        <li class="step"><img class="step__img" src="assets/img/steps/05-craftsmen.jpg" alt="" decoding="async" loading="lazy"><span class="step__n">05</span><h3><span>Craftsmen</span></h3><p>Masons, joiners and founders who have built with us for years. No stranger ever sets foot on site.</p></li>
+        <li class="step"><img class="step__img" src="assets/img/steps/06-handover.jpg" alt="" decoding="async" loading="lazy"><span class="step__n">06</span><h3><span>Handover</span></h3><p>Keys, drawings and every record are placed in your hands. Our copies are destroyed in your presence.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- VII. Correspondence -->
+  <section class="corr" id="correspondence" aria-labelledby="corr-title">
+    <div class="corr__media" aria-hidden="true">
+      <img class="corr__img" src="assets/film/residence-off.jpg" alt="" decoding="async" loading="lazy">
+      <img class="corr__img corr__img--on" src="assets/film/residence-dusk.jpg" alt="" decoding="async" loading="lazy">
+    </div>
+    <div class="corr__inner">
+      <h2 class="corr__title" id="corr-title">Write to us.<br>The reply reaches you alone.</h2>
+      <p class="lede">If someone you trust has given you our name, write to us. We answer through the channel you choose.</p>
+      <ul class="channels">
+        <li class="channels__pending" data-owner="signal"><span>Signal</span><em>Handle given on introduction</em></li>
+        <li class="channels__pending" data-owner="threema"><span>Threema</span><em>Handle given on introduction</em></li>
+        <li class="channels__pending" data-owner="email"><span>Email</span><em>Address given on introduction</em></li>
+      </ul>
+    </div>
+    <footer class="colophon">
+      <span>AL</span>
+      <span>The residence shown does not exist. Yours will never be shown.</span><span>No cookies. No analytics. No record of your visit.</span>
+    </footer>
+  </section>
+
+</main>
+
+<script src="assets/js/al.js?v=24" defer></script>
+</body>
+</html>
